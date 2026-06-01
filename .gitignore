@@ -1,0 +1,59 @@
+# ============================================================
+# Jerk5 — .gitignore
+# 코드만 git 으로 관리. 모델 가중치/데이터/코퍼스는 Google Drive 배포.
+# ============================================================
+
+# --- secrets (절대 commit 금지) ---
+.env
+*.env
+.dev.vars
+
+# --- 비공개 LLM 프롬프트 (prompts.example.py 를 복사해 사용) ---
+app/pipeline/prompts.py
+
+# --- 대용량 모델 가중치 / 데이터 (Drive 로 배포) ---
+*.pth
+*.pt
+*.npz
+*.npy
+*.onnx
+*.torchscript
+*.zip
+*.tar
+*.tar.gz
+
+# --- 학습 산출물 ---
+runs/
+wandb/
+debug_viz/
+**/corpus/
+**/checkpoints/
+
+# --- 런타임 산출물 ---
+storage/
+static/
+uploads/
+outputs/
+**/_env_backup/
+**/.torch_ext/
+
+# --- python ---
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.ipynb_checkpoints/
+
+# --- 로그 ---
+*.log
+*.err
+*.pid
+logs/
+
+# --- node / cloudflare ---
+node_modules/
+.wrangler/
+
+# --- OS ---
+.DS_Store
+Thumbs.db

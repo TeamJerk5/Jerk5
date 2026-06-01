@@ -1,0 +1,10 @@
+name = "weightlifting-referee"
+compatibility_date = "2026-01-01"
+pages_build_output_dir = "."
+
+# KV namespace ID is filled in after running:
+#   wrangler kv namespace create TUNNEL_KV
+# Both `id` (production) and `preview_id` (preview deployments) accept the same namespace id.
+[[kv_namespaces]]
+binding = "TUNNEL_KV"
+id = "<your-kv-namespace-id>"

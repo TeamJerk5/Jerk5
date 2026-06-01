@@ -1,0 +1,6 @@
+# mesh 렌더(gs_dual)는 env.bat 이 활성화하는 jerk5-service 환경에서 실행됩니다
+# (torch cu124 + gsplat 포함). 아래는 그 렌더에 필요한 핵심 패키지.
+gsplat>=1.5
+torch>=2.6
+numpy>=1.23
+opencv-python>=4.8

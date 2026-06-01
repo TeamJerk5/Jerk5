@@ -1,0 +1,20 @@
+# secrets
+.env
+
+# 런타임 산출물
+storage/
+static/
+uploads/
+outputs/
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+
+# build/cache
+.torch_ext/
+
+# 로그
+logs/
+*.log
